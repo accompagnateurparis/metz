@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.accompagnateur-metz.fr/sitemap.xml
